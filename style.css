@@ -65,24 +65,93 @@ h1{
     margin-top: 15px;
 
 }
-@media screen and (max-width: 768){
-    body{
-        width: 100%;
-        margin: 0;
-        padding: 10px;
+@media (max-width: 768px) {
+
+    /* Les deux colonnes s'empilent */
+    .contener {
+      display: flex !important;
+      flex-direction: column;
+      grid-template-columns: 1fr !important;
+      width: 100% !important;
+      min-height: auto;
     }
-    .contener{
-        width: 100%;
-        max-width: 100%;
+  
+    aside,
+    main {
+      width: 100% !important;
+      max-width: 100% !important;
+      padding: 20px 16px !important;
     }
-    img{
-        max-width: 100%;
-        height: auto;
+  
+    /* Photo de profil centrée */
+    .photo {
+      text-align: center;
+      margin-bottom: 20px;
     }
-    h1{
-        font-size: 24px;
+  
+    .photo img {
+      width: 150px !important;
+      height: 150px !important;
+      object-fit: cover;
+      border-radius: 50%;
     }
-    p{
-        font-size: 14px
-    };
-}
+  
+    /* Nom et titre */
+    h1 {
+      font-size: 1.7rem !important;
+      line-height: 1.2;
+      word-break: break-word;
+    }
+  
+    .titre {
+      font-size: 1.2rem !important;
+    }
+  
+    /* Titres de sections */
+    h3 {
+      font-size: 1.15rem !important;
+    }
+  
+    h4 {
+      font-size: 1rem !important;
+    }
+  
+    /* Textes : pas de débordement */
+    p, li, a {
+      font-size: 0.95rem !important;
+      line-height: 1.6;
+      word-wrap: break-word;
+      overflow-wrap: anywhere;
+    }
+  
+    ul {
+      padding-left: 22px;
+    }
+  
+    /* Les traits dorés restent dans l'écran */
+    .trait,
+    .trait1 {
+      width: 100% !important;
+      max-width: 100%;
+    }
+  
+    section {
+      margin-bottom: 20px;
+    }
+  }
+  
+  @media (max-width: 480px) {
+    h1 {
+      font-size: 1.45rem !important;
+    }
+  
+    .photo img {
+      width: 125px !important;
+      height: 125px !important;
+    }
+  
+    aside,
+    main {
+      padding: 16px 12px !important;
+    }
+  }
